@@ -192,5 +192,13 @@
     "name": "Axiom of Choice and bases for vector spaces over a specific field",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "status-change",
+    "id": 18,
+    "name": "Scott sets and standard systems of models of PA",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
