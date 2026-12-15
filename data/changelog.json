@@ -200,5 +200,13 @@
     "name": "Scott sets and standard systems of models of PA",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "status-change",
+    "id": 1,
+    "name": "Vaught's Conjecture",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
