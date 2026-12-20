@@ -208,5 +208,13 @@
     "name": "Vaught's Conjecture",
     "old_status": "open",
     "new_status": "claimed-proof-no-consensus"
+  },
+  {
+    "date": "2026-12-20",
+    "type": "status-change",
+    "id": 21,
+    "name": "Sacks's Conjecture on embedding partial orders in the Turing degrees",
+    "old_status": "open",
+    "new_status": "claimed-proof-no-consensus"
   }
 ]
